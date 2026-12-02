@@ -1,1 +1,27 @@
-substation-chatbot/backend/data/qdrant_local/
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Frontend build/deps
+frontend/node_modules/
+frontend/dist/
+
+# Runtime generated data & local databases
+data/raw_docs/
+data/uploads/
+data/qdrant_local/
+data/chatbot.db
+data/bm25_index.pkl
+backend/data/
+models/

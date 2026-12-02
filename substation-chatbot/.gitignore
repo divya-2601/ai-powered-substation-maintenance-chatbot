@@ -1,7 +1,0 @@
-.env
-venv/
-data/raw_docs/
-models/
-__pycache__/
-*.py[cod]
-*.so
